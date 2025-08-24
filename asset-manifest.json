@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/MyResumeWeb/static/css/main.8cdbcc2a.css",
+    "main.js": "/MyResumeWeb/static/js/main.cdd03fe7.js",
+    "static/js/453.c173b4f9.chunk.js": "/MyResumeWeb/static/js/453.c173b4f9.chunk.js",
+    "static/media/profile.png": "/MyResumeWeb/static/media/profile.144eb67cea1ab50b7dee.png",
+    "index.html": "/MyResumeWeb/index.html",
+    "main.8cdbcc2a.css.map": "/MyResumeWeb/static/css/main.8cdbcc2a.css.map",
+    "main.cdd03fe7.js.map": "/MyResumeWeb/static/js/main.cdd03fe7.js.map",
+    "453.c173b4f9.chunk.js.map": "/MyResumeWeb/static/js/453.c173b4f9.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.8cdbcc2a.css",
+    "static/js/main.cdd03fe7.js"
+  ]
+}
